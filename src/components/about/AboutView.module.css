@@ -1,0 +1,299 @@
+.page {
+  width: 100%;
+  background-color: var(--color-brand-ivory);
+}
+
+/* 1. Our Story Hero */
+.storyHero {
+  background-color: #fcf5eb;
+  border-bottom: 1px solid var(--color-brand-border);
+  padding: var(--space-16) var(--space-6);
+}
+
+/* 2. Our Vision & Our Mission */
+.vmSection {
+  background-color: #e8dccb;
+  padding: var(--space-16) var(--space-6);
+  border-bottom: 1px solid var(--color-brand-border);
+}
+
+.vmGrid {
+  max-width: var(--container-max-width);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-8);
+}
+
+.vmCard {
+  background-color: var(--color-brand-ivory);
+  border: 1px solid var(--color-brand-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-6);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.vmMedia {
+  aspect-ratio: 4 / 3;
+  width: 100%;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid var(--color-brand-border);
+  background-color: #fcf5eb;
+}
+
+.vmTitle {
+  font-family: var(--font-display);
+  font-size: var(--text-2xl);
+  color: var(--color-brand-burgundy);
+  margin: 0;
+}
+
+.splitInner {
+  max-width: var(--container-max-width);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: var(--space-12);
+  align-items: center;
+}
+
+.splitReverse {
+  grid-template-columns: 0.95fr 1.05fr;
+}
+
+.singleInner {
+  grid-template-columns: 1fr;
+  max-width: 48rem;
+}
+
+.textCol {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.eyebrow {
+  margin: 0;
+  font-size: var(--text-xs);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  font-weight: 500;
+  color: var(--color-brand-burgundy);
+}
+
+.heroHeading {
+  font-family: var(--font-display);
+  font-size: clamp(2.125rem, 4vw, 3.25rem);
+  line-height: 1.12;
+  letter-spacing: -0.015em;
+  color: var(--color-brand-charcoal);
+}
+
+.heroDescription {
+  margin: 0;
+  font-size: clamp(0.975rem, 1.3vw, 1.125rem);
+  line-height: 1.65;
+  color: var(--color-brand-muted);
+}
+
+.mediaFrame {
+  aspect-ratio: 4 / 3;
+  width: 100%;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid var(--color-brand-border);
+  background-color: #e8dccb;
+}
+
+.coverImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.sectionHeading {
+  font-family: var(--font-display);
+  font-size: clamp(1.75rem, 3vw, 2.35rem);
+  color: var(--color-brand-burgundy);
+  letter-spacing: -0.01em;
+  margin-bottom: var(--space-2);
+}
+
+.bodyText {
+  margin: 0;
+  font-size: var(--text-base);
+  line-height: 1.7;
+  color: var(--color-brand-charcoal);
+  white-space: pre-line;
+}
+
+/* Why Choose Smart Decor */
+.whySection {
+  background-color: #fcf5eb;
+  padding: var(--space-16) var(--space-6);
+}
+
+.container {
+  max-width: var(--container-max-width);
+  margin: 0 auto;
+}
+
+.whyGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-6);
+  margin-top: var(--space-8);
+}
+
+.whyCard {
+  background-color: var(--color-brand-ivory);
+  border: 1px solid var(--color-brand-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-6);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.whyNumber {
+  font-size: var(--text-xs);
+  letter-spacing: 0.12em;
+  color: var(--color-brand-rose);
+  font-weight: 600;
+}
+
+.whyTitle {
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  color: var(--color-brand-charcoal);
+}
+
+.whyDesc {
+  margin: 0;
+  font-size: var(--text-sm);
+  line-height: 1.6;
+  color: var(--color-brand-muted);
+}
+
+/* Our Work */
+.worksSection {
+  background-color: var(--color-brand-ivory);
+  padding: var(--space-16) var(--space-6);
+  border-top: 1px solid var(--color-brand-border);
+}
+
+.worksGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--space-6) var(--space-5);
+  margin-top: var(--space-8);
+}
+
+/* Closing CTA */
+.ctaSection {
+  background: linear-gradient(135deg, #fcf5eb 0%, #f9e8ec 100%);
+  border-top: 1px solid var(--color-brand-border);
+  padding: var(--space-16) var(--space-6);
+  text-align: center;
+}
+
+.ctaInner {
+  max-width: 42rem;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+.ctaHeading {
+  font-family: var(--font-display);
+  font-size: clamp(1.85rem, 3.2vw, 2.6rem);
+  line-height: 1.15;
+  color: var(--color-brand-burgundy);
+}
+
+.ctaActions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-3);
+  margin-top: var(--space-2);
+}
+
+.primaryBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: 0.85rem 1.75rem;
+  border-radius: var(--radius-md);
+  background-color: var(--color-brand-burgundy);
+  color: var(--color-on-brand);
+  font-size: var(--text-sm);
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.primaryBtn:hover {
+  background-color: var(--color-brand-burgundy-dark);
+}
+
+.secondaryBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: 0.85rem 1.5rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-brand-burgundy);
+  background-color: var(--color-brand-ivory);
+  color: var(--color-brand-burgundy);
+  font-size: var(--text-sm);
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.emptyState {
+  max-width: 34rem;
+  margin: var(--space-16) auto;
+  padding: var(--space-12) var(--space-6);
+  text-align: center;
+  border: 1px solid var(--color-brand-border);
+  border-radius: var(--radius-lg);
+  background-color: #fcf5eb;
+  color: var(--color-brand-muted);
+  font-size: var(--text-sm);
+}
+
+@media (max-width: 1024px) {
+  .worksGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 860px) {
+  .splitInner,
+  .splitReverse,
+  .vmGrid,
+  .whyGrid {
+    grid-template-columns: 1fr;
+    gap: var(--space-6);
+  }
+}
+
+@media (max-width: 640px) {
+  .storyHero,
+  .vmSection,
+  .whySection,
+  .worksSection,
+  .ctaSection {
+    padding: var(--space-12) var(--space-4);
+  }
+
+  .worksGrid {
+    grid-template-columns: 1fr;
+  }
+}

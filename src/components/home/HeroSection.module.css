@@ -1,0 +1,138 @@
+.hero {
+  position: relative;
+  width: 100%;
+  min-height: clamp(26rem, 68vh, 42rem);
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  background-color: var(--color-brand-cream);
+  border-bottom: 1px solid var(--color-brand-border);
+}
+
+.heroWithImage {
+  background-color: var(--color-brand-cream);
+}
+
+.bgImage {
+  object-fit: cover;
+  object-position: center;
+  animation: heroImageFadeIn 0.3s ease-out both;
+}
+
+@keyframes heroImageFadeIn {
+  from {
+    opacity: 0.25;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(30, 27, 24, 0.78) 0%,
+    rgba(30, 27, 24, 0.52) 55%,
+    rgba(30, 27, 24, 0.24) 100%
+  );
+}
+
+.container {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: var(--container-max-width);
+  margin: 0 auto;
+  padding: var(--space-16) var(--space-6);
+}
+
+.content {
+  max-width: 38rem;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-4);
+}
+
+.eyebrow {
+  margin: 0;
+  font-size: var(--text-xs);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  font-weight: 500;
+  color: var(--color-brand-burgundy);
+}
+
+.heroWithImage .eyebrow {
+  color: var(--color-brand-rose);
+}
+
+.heading {
+  font-family: var(--font-display);
+  font-size: clamp(2.125rem, 4.5vw, 3.5rem);
+  line-height: 1.12;
+  letter-spacing: -0.015em;
+  color: var(--color-brand-charcoal);
+}
+
+.heroWithImage .heading {
+  color: var(--color-brand-ivory);
+}
+
+.description {
+  margin: 0;
+  font-size: clamp(0.95rem, 1.3vw, 1.125rem);
+  line-height: 1.6;
+  color: var(--color-brand-muted);
+  max-width: 34rem;
+}
+
+.heroWithImage .description {
+  color: rgba(253, 253, 252, 0.9);
+}
+
+.ctaButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: var(--space-2);
+  padding: 0.85rem 1.75rem;
+  border-radius: var(--radius-md);
+  background-color: var(--color-brand-burgundy);
+  color: var(--color-on-brand);
+  font-size: var(--text-sm);
+  font-weight: 500;
+  letter-spacing: 0.03em;
+  text-decoration: none;
+  border: 1px solid var(--color-brand-burgundy);
+  transition: background-color 0.18s ease, border-color 0.18s ease;
+}
+
+.ctaButton:hover {
+  background-color: var(--color-brand-burgundy-dark);
+  border-color: var(--color-brand-burgundy-dark);
+}
+
+.heroWithImage .ctaButton {
+  border-color: rgba(216, 140, 137, 0.45);
+}
+
+@media (max-width: 768px) {
+  .hero {
+    min-height: clamp(22rem, 56vh, 32rem);
+  }
+
+  .scrim {
+    background: linear-gradient(
+      180deg,
+      rgba(30, 27, 24, 0.48) 0%,
+      rgba(30, 27, 24, 0.76) 100%
+    );
+  }
+
+  .container {
+    padding: var(--space-12) var(--space-4);
+  }
+}

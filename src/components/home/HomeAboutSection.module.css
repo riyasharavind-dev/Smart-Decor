@@ -1,0 +1,116 @@
+.section {
+  width: 100%;
+  background-color: #fcf5eb;
+  border-top: 1px solid var(--color-brand-border);
+  padding: var(--space-16) var(--space-6);
+}
+
+.container {
+  max-width: var(--container-max-width);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  gap: var(--space-12);
+  align-items: center;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-4);
+}
+
+.label {
+  margin: 0;
+  font-size: 0.75rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  font-weight: 500;
+  color: var(--color-brand-burgundy);
+}
+
+.heading {
+  font-family: var(--font-display);
+  font-size: clamp(1.85rem, 3.2vw, 2.75rem);
+  line-height: 1.15;
+  letter-spacing: -0.015em;
+  color: var(--color-brand-charcoal);
+}
+
+.description {
+  margin: 0;
+  max-width: 34rem;
+  font-size: var(--text-base);
+  line-height: 1.65;
+  color: var(--color-brand-muted);
+}
+
+.ctaBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: var(--space-2);
+  padding: 0.85rem 1.65rem;
+  border-radius: var(--radius-md);
+  background-color: var(--color-brand-burgundy);
+  color: var(--color-on-brand);
+  font-size: var(--text-sm);
+  font-weight: 500;
+  text-decoration: none;
+  transition: background-color 0.15s ease;
+}
+
+.ctaBtn:hover {
+  background-color: var(--color-brand-burgundy-dark);
+}
+
+.mediaWrap {
+  max-width: 100%;
+  justify-self: end;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid var(--color-brand-border);
+  background-color: #e8dccb;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.image {
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: 28rem;
+  display: block;
+}
+
+.placeholder {
+  width: 22rem;
+  max-width: 100%;
+  aspect-ratio: 3 / 4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-6);
+  text-align: center;
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  color: var(--color-brand-burgundy);
+}
+
+@media (max-width: 860px) {
+  .section {
+    padding: var(--space-12) var(--space-4);
+  }
+
+  .container {
+    grid-template-columns: 1fr;
+    gap: var(--space-8);
+  }
+
+  .mediaWrap {
+    max-width: 100%;
+    justify-self: start;
+  }
+}

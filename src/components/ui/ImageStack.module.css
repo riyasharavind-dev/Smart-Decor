@@ -1,0 +1,125 @@
+.stack {
+  position: relative;
+  width: 100%;
+  max-width: 27rem;
+  aspect-ratio: 4 / 5;
+  margin: 0 auto;
+}
+
+.stackAlignRight {
+  margin: 0 auto;
+}
+
+.stackAlignLeft {
+  margin: 0 auto;
+}
+
+.layer {
+  position: absolute;
+  left: 50%;
+  top: 7%;
+  width: 66%;
+  height: 84%;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid var(--color-brand-border);
+  background-color: #e8dccb;
+  box-shadow: 0 14px 32px rgba(30, 27, 24, 0.15);
+  transform-origin: center bottom;
+  transition: transform 0.8s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.6s ease;
+  will-change: transform, opacity;
+}
+
+.layerFront {
+  z-index: 3;
+  transform: translateX(-50%) rotate(0deg);
+}
+
+/* Initial tucked state before scrolling into view */
+.layerSecond {
+  z-index: 2;
+  transform: translateX(-50%) rotate(0deg) scale(0.95);
+  opacity: 0.65;
+}
+
+.layerThird {
+  z-index: 1;
+  transform: translateX(-50%) rotate(0deg) scale(0.92);
+  opacity: 0.55;
+}
+
+/* Fanned-out tilted state once scrolled into view */
+.stackSpread .layerSecond {
+  transform: translateX(-76%) rotate(-12deg);
+  opacity: 0.96;
+}
+
+.stackSpread .layerThird {
+  transform: translateX(-24%) rotate(12deg);
+  opacity: 0.92;
+  transition-delay: 0.08s;
+}
+
+.singleCard {
+  position: relative;
+  width: 74%;
+  height: 88%;
+  margin: 6% auto 0;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid var(--color-brand-border);
+  background-color: #e8dccb;
+  box-shadow: 0 12px 28px rgba(30, 27, 24, 0.12);
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-6);
+  text-align: center;
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  color: var(--color-brand-burgundy);
+}
+
+@media (max-width: 860px) {
+  .stack {
+    max-width: 22rem;
+    margin: 0 auto;
+  }
+
+  .stackSpread .layerSecond {
+    transform: translateX(-72%) rotate(-10deg);
+  }
+
+  .stackSpread .layerThird {
+    transform: translateX(-28%) rotate(10deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .layer {
+    transition: none;
+  }
+
+  .layerSecond {
+    transform: translateX(-76%) rotate(-12deg);
+    opacity: 0.96;
+  }
+
+  .layerThird {
+    transform: translateX(-24%) rotate(12deg);
+    opacity: 0.92;
+  }
+}

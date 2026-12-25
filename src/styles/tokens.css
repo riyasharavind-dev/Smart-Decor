@@ -1,0 +1,50 @@
+:root {
+  /* Brand Colours */
+  --color-brand-burgundy: #702B4B;
+  --color-brand-burgundy-dark: #59213B;
+  --color-brand-rose: #D88C89;
+  --color-brand-cream: #FCF5EB;
+  --color-brand-ivory: #FDFDFC;
+  --color-brand-charcoal: #1E1B18;
+  --color-brand-muted: #6E6560;
+  --color-brand-border: #E8DDD0;
+
+  /* Semantic Colours */
+  --color-background: var(--color-brand-ivory);
+  --color-foreground: var(--color-brand-charcoal);
+  --color-on-brand: #FFFFFF;
+  --color-on-brand-muted: rgba(255, 255, 255, 0.4);
+
+  /* Typography */
+  --font-display: var(--font-bodoni-moda), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-dm-sans), -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.8125rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: 2rem;
+
+  /* Spacing */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+
+  /* Border Radius */
+  --radius-none: 0;
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-full: 9999px;
+
+  /* Layout & Elevation */
+  --container-max-width: 80rem;
+  --announcement-height: 2.25rem;
+}
